@@ -1,0 +1,56 @@
+h1{
+font-size: 50px;
+text-align: center;
+text-decoration: underline;
+}
+.blog{
+margin: auto;
+width: 1350px;
+}
+.blogCard{
+width: 350px;
+height: 250px;
+background:pink;
+color: black;
+display: inline-block;
+padding: 25px 30px 10px 15px;
+margin: 2px;
+}
+h2{
+text-align: center;
+}
+.blogDetails{
+    text-align: justify;
+    font-size:10 px;
+}
+.blogButton{
+    text-decoration: none;
+    color:black;
+    border: 1px solid;
+    padding: 5px 5px;
+    border-radius: 15px;
+    transition: 0.1s;
+}
+.blogButton:hover{
+    background:black;
+    color: white;
+}
+.blog1{
+    background: greenyellow;
+}
+.blog2{
+background:maroon;
+}
+.blog3{
+    background:mediumturquoise;
+}
+
+
+
+
+
+
+
+
+
+
